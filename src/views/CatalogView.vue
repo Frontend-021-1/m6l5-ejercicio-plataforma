@@ -5,7 +5,7 @@ const productos = [
     id: 1,
     name: 'Tablet',
     price: 24000,
-    description: 'Una tablet'
+    description: 'Una tablet',
   },
   {
     id: 2,
