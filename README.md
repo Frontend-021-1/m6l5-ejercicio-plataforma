@@ -22,3 +22,5 @@ pnpm dev
 - Catalog: ruta estática con una lista de productos: `/catalog`
 - About: ruta estática: `/about`, tiene un alias `/acerca`
 - Product: ruta dinámica, recibe un `id` como prop (configurado desde Vue Router)
+
+### Requerimientos técnicos

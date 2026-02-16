@@ -45,6 +45,7 @@ const productos = [
         </div>
       </div>
     </div>
+    <RouterLink class="d-block text-center mt-3" :to="{ name: 'Home' }">← Volver al inicio</RouterLink>
   </div>
 </template>
 

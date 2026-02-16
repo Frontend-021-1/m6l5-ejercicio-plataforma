@@ -24,7 +24,7 @@ const router = createRouter({
     {
       path: '/product/:id',
       name: 'Product',
-      props: true,
+      props: true, // se le pasará al componente ↓ el parametro dinamico (id) como una prop
       component: () => import('@/views/ProductView.vue'),
     },
     {

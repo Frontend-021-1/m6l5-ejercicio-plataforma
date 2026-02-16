@@ -1,11 +1,14 @@
 <script setup>
+import Header from '@/components/Header.vue';
 
+
+defineProps({
+  id: String
+})
 </script>
 
 <template>
-  <div>
-    <h1>Producto</h1>
-  </div>
+  <Header :title="`Producto con id: ${id}`" subtitle="Es un muy buen producto" />
 </template>
 
 <style scoped></style>
